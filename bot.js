@@ -3,7 +3,7 @@ const mineflayer = require('mineflayer')
 function startBot() {
   const bot = mineflayer.createBot({
     host: 'mangoosmp.mcsh.gg',
-    port: 10097,
+    port: 25565,
     username: 'MangoBot',
     version: '1.20.1'
   })
