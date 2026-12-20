@@ -2,7 +2,7 @@ require('http').createServer((req,res)=>{res.end('Bot is online')}).listen(proce
 const mineflayer = require('mineflayer');
 
 const bot = mineflayer.createBot({
-  host: 'afkbk1.mcsh.gg',
+  host: 'mangoosmp.mcsh.gg',
   port: 25565,
   username: 'AFKBot',
   version: '1.20.1'
