@@ -1,3 +1,4 @@
+require('http').createServer((req,res)=>{res.end('Bot is online')}).listen(process.env.PORT || 10000);
 const mineflayer = require('mineflayer')
 
 function startBot() {
